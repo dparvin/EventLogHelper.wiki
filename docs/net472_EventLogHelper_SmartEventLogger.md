@@ -10,8 +10,23 @@ public sealed class SmartEventLogger
 
 | name | description |
 | --- | --- |
-| static [Log](net472_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (18 methods) |
+| static [LogName](net472_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the log. |
+| static [MachineName](net472_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine. |
+| static [MaxKilobytes](net472_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum kilobytes. |
+| static [RetentionDays](net472_EventLogHelper_SmartEventLogger_RetentionDays) { get; set; } | Gets or sets the retention days. |
+| static [SourceName](net472_EventLogHelper_SmartEventLogger_SourceName) { get; set; } | Gets or sets the name of the source. |
+| static [TruncationMarker](net472_EventLogHelper_SmartEventLogger_TruncationMarker) { get; set; } | Gets or sets the truncation marker. |
+| static [WriteInitEntry](net472_EventLogHelper_SmartEventLogger_WriteInitEntry) { get; set; } | Gets or sets a value indicating whether to write initialize entry when creating a new log file. |
+| static [CanReadRegistryForLog](net472_EventLogHelper_SmartEventLogger_CanReadRegistryForLog)(…) | Determines if the current user has access (read or write) to the registry key for a given event log. |
+| static [CanReadRegistryForLogAndSource](net472_EventLogHelper_SmartEventLogger_CanReadRegistryForLogAndSource)(…) | Checks if the current user has read access to the registry key for a specific event log source. |
+| static [DefaultSource](net472_EventLogHelper_SmartEventLogger_DefaultSource)(…) | Attempts to determine a default source name for the given event log by inspecting the registry. (2 methods) |
+| static [GetLog](net472_EventLogHelper_SmartEventLogger_GetLog)(…) | Gets the entry log class to use for writing to the event log. (4 methods) |
+| static [IsSourceRegisteredToLog](net472_EventLogHelper_SmartEventLogger_IsSourceRegisteredToLog)(…) | Checks whether a specific source is registered to a specific event log on the specified machine. |
+| static [Log](net472_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (36 methods) |
+| static [MaxSource](net472_EventLogHelper_SmartEventLogger_MaxSource)(…) | Truncates the source name to meet the maximum length allowed by the Windows Event Log system. |
+| static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Sets the registry reader. |
 | static [SetWriter](net472_EventLogHelper_SmartEventLogger_SetWriter)(…) | Sets the [`IEventLogWriter`](net472_EventLogHelper_IEventLogWriter) implementation used for logging operations. |
+| static [Source](net472_EventLogHelper_SmartEventLogger_Source)(…) | Returns a default event source name. If none is provided, this attempts to determine the calling method's fully qualified name as the source. |
 
 ## Remarks
 
@@ -24,7 +39,7 @@ This module abstracts common patterns for writing entries to the Windows Event L
 
 The default event log is `Application`. If no source is provided, a fully qualified method name (including namespace and class) is used as the source identifier.
 
-This module is suitable for both production use (via [`RealEventLogWriter`](net472_EventLogHelper_RealEventLogWriter)) and unit testing (via a test implementation such as `EventLogHelper.Tests.TestEventLogWriter` in a separate test project).
+This module is suitable for both production use (via RealEventLogWriter) and unit testing (via a test implementation such as `EventLogHelper.Tests.TestEventLogWriter` in a separate test project).
 
 ## See Also
 

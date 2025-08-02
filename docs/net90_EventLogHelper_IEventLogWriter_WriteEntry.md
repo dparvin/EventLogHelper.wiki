@@ -3,14 +3,16 @@
 Writes an entry to the specified event log using the given parameters.
 
 ```csharp
-public void WriteEntry(string log, string source, string message, EventLogEntryType eventType, 
-    int eventId, short category, byte[] rawData)
+public void WriteEntry(string machineName, string logName, string sourceName, string message, 
+    EventLogEntryType eventType, int eventId, short category, byte[] rawData, int maxKilobytes, 
+    int retentionDays, bool writeInitEntry)
 ```
 
 | parameter | description |
 | --- | --- |
-| log | The name of the event log to write to (e.g., "Application" or "CustomLog"). |
-| source | The source of the log entry. This must be registered with the specified log. |
+| machineName | The name of the machine where this is getting logged to. |
+| logName | The name of the event log to write to (e.g., "Application" or "CustomLog"). |
+| sourceName | The source of the log entry. This must be registered with the specified log. |
 | message | The message text to log. If too long, it will be truncated to the maximum allowed length. |
 | eventType | The type of event to log (e.g., Information, Error). |
 | eventId | The application-defined identifier for the event. |

@@ -3,12 +3,13 @@
 Determines whether the specified event log exists on the local computer.
 
 ```csharp
-public bool Exists(string logName)
+public bool Exists(string logName, string machineName)
 ```
 
 | parameter | description |
 | --- | --- |
 | logName | The name of the event log to check (e.g., "Application", "System", or a custom log name). |
+| machineName | Name of the machine. |
 
 ## Return Value
 

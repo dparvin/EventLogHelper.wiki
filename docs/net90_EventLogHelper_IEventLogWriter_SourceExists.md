@@ -3,13 +3,13 @@
 Determines whether the specified event source is registered with the given event log on the local computer.
 
 ```csharp
-public bool SourceExists(string source, string logName)
+public bool SourceExists(string sourceName, string machineName)
 ```
 
 | parameter | description |
 | --- | --- |
-| source | The name of the event source to check. |
-| logName | The name of the event log in which to look for the source (e.g., "Application"). |
+| sourceName | The name of the event source to check. |
+| machineName | Name of the machine. |
 
 ## Return Value
 

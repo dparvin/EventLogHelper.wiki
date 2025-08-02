@@ -8,7 +8,7 @@ public static void SetWriter(IEventLogWriter writer)
 
 | parameter | description |
 | --- | --- |
-| writer | The custom writer instance to use. This allows swapping out the default [`RealEventLogWriter`](net90_EventLogHelper_RealEventLogWriter) for testing or alternate logging implementations. |
+| writer | The custom writer instance to use. This allows swapping out the default RealEventLogWriter for testing or alternate logging implementations. |
 
 ## Remarks
 

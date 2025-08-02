@@ -3,13 +3,14 @@
 Creates a new event source and associates it with the specified event log, if it does not already exist.
 
 ```csharp
-public void CreateEventSource(string source, string logName)
+public void CreateEventSource(string sourceName, string logName, string machineName)
 ```
 
 | parameter | description |
 | --- | --- |
-| source | The name of the event source to create. |
+| sourceName | The name of the event source to create. |
 | logName | The name of the event log to associate the source with (e.g., "Application"). |
+| machineName | Name of the machine. |
 
 ## Remarks
 

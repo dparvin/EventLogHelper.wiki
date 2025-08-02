@@ -12,6 +12,7 @@ public interface IEventLogWriter
 | --- | --- |
 | [CreateEventSource](net90_EventLogHelper_IEventLogWriter_CreateEventSource)(…) | Creates a new event source and associates it with the specified event log, if it does not already exist. |
 | [Exists](net90_EventLogHelper_IEventLogWriter_Exists)(…) | Determines whether the specified event log exists on the local computer. |
+| [GetLog](net90_EventLogHelper_IEventLogWriter_GetLog)(…) | Gets the log. |
 | [SourceExists](net90_EventLogHelper_IEventLogWriter_SourceExists)(…) | Determines whether the specified event source is registered with the given event log on the local computer. |
 | [WriteEntry](net90_EventLogHelper_IEventLogWriter_WriteEntry)(…) | Writes an entry to the specified event log using the given parameters. |
 
