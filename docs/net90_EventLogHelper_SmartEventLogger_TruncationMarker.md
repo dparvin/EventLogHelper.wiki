@@ -1,6 +1,6 @@
 # SmartEventLogger.TruncationMarker property
 
-Gets or sets the truncation marker.
+Gets or sets the marker text used when a message is too long and must be truncated.
 
 ```csharp
 public static string TruncationMarker { get; set; }
@@ -8,7 +8,7 @@ public static string TruncationMarker { get; set; }
 
 ## Property Value
 
-The truncation marker.
+A string appended to truncated log entries. Defaults to `"... [TRUNCATED]"`.
 
 ## See Also
 

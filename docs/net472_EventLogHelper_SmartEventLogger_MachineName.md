@@ -1,6 +1,6 @@
 # SmartEventLogger.MachineName property
 
-Gets or sets the name of the machine.
+Gets or sets the name of the machine where log entries will be written.
 
 ```csharp
 public static string MachineName { get; set; }
@@ -8,7 +8,7 @@ public static string MachineName { get; set; }
 
 ## Property Value
 
-The name of the machine.
+A string representing the machine name. Use `"."` for the local machine.
 
 ## See Also
 

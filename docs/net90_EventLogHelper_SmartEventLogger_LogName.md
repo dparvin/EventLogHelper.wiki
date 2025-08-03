@@ -1,6 +1,6 @@
 # SmartEventLogger.LogName property
 
-Gets or sets the name of the log.
+Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System").
 
 ```csharp
 public static string LogName { get; set; }
@@ -8,7 +8,7 @@ public static string LogName { get; set; }
 
 ## Property Value
 
-The name of the log.
+A string specifying the log name. Defaults to `"Application"`.
 
 ## See Also
 

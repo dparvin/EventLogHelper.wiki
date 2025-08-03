@@ -1,6 +1,6 @@
 # SmartEventLogger.WriteInitEntry property
 
-Gets or sets a value indicating whether to write initialize entry when creating a new log file.
+Gets or sets a value indicating whether an informational entry should be written when a new log is created.
 
 ```csharp
 public static bool WriteInitEntry { get; set; }
@@ -8,7 +8,7 @@ public static bool WriteInitEntry { get; set; }
 
 ## Property Value
 
-`true` if while creating a log, write initialize entry; otherwise, `false`.
+`True` to log an initialization message; otherwise, `False`. Defaults to `False`.
 
 ## See Also
 

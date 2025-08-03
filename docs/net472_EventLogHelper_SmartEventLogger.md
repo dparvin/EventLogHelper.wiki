@@ -10,13 +10,13 @@ public sealed class SmartEventLogger
 
 | name | description |
 | --- | --- |
-| static [LogName](net472_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the log. |
-| static [MachineName](net472_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine. |
-| static [MaxKilobytes](net472_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum kilobytes. |
-| static [RetentionDays](net472_EventLogHelper_SmartEventLogger_RetentionDays) { get; set; } | Gets or sets the retention days. |
-| static [SourceName](net472_EventLogHelper_SmartEventLogger_SourceName) { get; set; } | Gets or sets the name of the source. |
-| static [TruncationMarker](net472_EventLogHelper_SmartEventLogger_TruncationMarker) { get; set; } | Gets or sets the truncation marker. |
-| static [WriteInitEntry](net472_EventLogHelper_SmartEventLogger_WriteInitEntry) { get; set; } | Gets or sets a value indicating whether to write initialize entry when creating a new log file. |
+| static [LogName](net472_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System"). |
+| static [MachineName](net472_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine where log entries will be written. |
+| static [MaxKilobytes](net472_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum allowed size of the event log in kilobytes. |
+| static [RetentionDays](net472_EventLogHelper_SmartEventLogger_RetentionDays) { get; set; } | Gets or sets the number of days event entries are retained before being overwritten. |
+| static [SourceName](net472_EventLogHelper_SmartEventLogger_SourceName) { get; set; } | Gets or sets the name of the event source associated with log entries. |
+| static [TruncationMarker](net472_EventLogHelper_SmartEventLogger_TruncationMarker) { get; set; } | Gets or sets the marker text used when a message is too long and must be truncated. |
+| static [WriteInitEntry](net472_EventLogHelper_SmartEventLogger_WriteInitEntry) { get; set; } | Gets or sets a value indicating whether an informational entry should be written when a new log is created. |
 | static [CanReadRegistryForLog](net472_EventLogHelper_SmartEventLogger_CanReadRegistryForLog)(…) | Determines if the current user has access (read or write) to the registry key for a given event log. |
 | static [CanReadRegistryForLogAndSource](net472_EventLogHelper_SmartEventLogger_CanReadRegistryForLogAndSource)(…) | Checks if the current user has read access to the registry key for a specific event log source. |
 | static [DefaultSource](net472_EventLogHelper_SmartEventLogger_DefaultSource)(…) | Attempts to determine a default source name for the given event log by inspecting the registry. (2 methods) |
@@ -24,7 +24,7 @@ public sealed class SmartEventLogger
 | static [IsSourceRegisteredToLog](net472_EventLogHelper_SmartEventLogger_IsSourceRegisteredToLog)(…) | Checks whether a specific source is registered to a specific event log on the specified machine. |
 | static [Log](net472_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (36 methods) |
 | static [MaxSource](net472_EventLogHelper_SmartEventLogger_MaxSource)(…) | Truncates the source name to meet the maximum length allowed by the Windows Event Log system. |
-| static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Sets the registry reader. |
+| static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Specifies the [`IRegistryReader`](net472_EventLogHelper_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources). |
 | static [SetWriter](net472_EventLogHelper_SmartEventLogger_SetWriter)(…) | Sets the [`IEventLogWriter`](net472_EventLogHelper_IEventLogWriter) implementation used for logging operations. |
 | static [Source](net472_EventLogHelper_SmartEventLogger_Source)(…) | Returns a default event source name. If none is provided, this attempts to determine the calling method's fully qualified name as the source. |
 

@@ -1,6 +1,6 @@
 # SmartEventLogger.MaxKilobytes property
 
-Gets or sets the maximum kilobytes.
+Gets or sets the maximum allowed size of the event log in kilobytes.
 
 ```csharp
 public static int MaxKilobytes { get; set; }
@@ -8,7 +8,11 @@ public static int MaxKilobytes { get; set; }
 
 ## Property Value
 
-The maximum kilobytes.
+An integer representing the size in kilobytes. Defaults to `1,048,576` (1 GB).
+
+## Remarks
+
+Applies only when creating or configuring new custom logs. May require administrative privileges.
 
 ## See Also
 

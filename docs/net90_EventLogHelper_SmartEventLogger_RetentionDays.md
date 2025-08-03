@@ -1,6 +1,6 @@
 # SmartEventLogger.RetentionDays property
 
-Gets or sets the retention days.
+Gets or sets the number of days event entries are retained before being overwritten.
 
 ```csharp
 public static int RetentionDays { get; set; }
@@ -8,7 +8,11 @@ public static int RetentionDays { get; set; }
 
 ## Property Value
 
-The retention days.
+An integer representing the retention duration in days. Defaults to `7`.
+
+## Remarks
+
+Used when initializing a new event log. May be ignored depending on overflow policy or system restrictions.
 
 ## See Also
 

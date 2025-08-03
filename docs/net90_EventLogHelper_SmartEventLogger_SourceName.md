@@ -1,6 +1,6 @@
 # SmartEventLogger.SourceName property
 
-Gets or sets the name of the source.
+Gets or sets the name of the event source associated with log entries.
 
 ```csharp
 public static string SourceName { get; set; }
@@ -8,7 +8,7 @@ public static string SourceName { get; set; }
 
 ## Property Value
 
-The name of the source.
+A string representing the source name. If not set, a source is inferred automatically using the calling method's context.
 
 ## See Also
 
