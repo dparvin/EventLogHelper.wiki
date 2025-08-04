@@ -23,6 +23,7 @@ public sealed class SmartEventLogger
 | static [GetLog](net472_EventLogHelper_SmartEventLogger_GetLog)(…) | Gets the entry log class to use for writing to the event log. (4 methods) |
 | static [IsSourceRegisteredToLog](net472_EventLogHelper_SmartEventLogger_IsSourceRegisteredToLog)(…) | Checks whether a specific source is registered to a specific event log on the specified machine. |
 | static [Log](net472_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (36 methods) |
+| static [LogEntry](net472_EventLogHelper_SmartEventLogger_LogEntry)(…) | Writes a log entry to the specified EventLog with the given parameters. (11 methods) |
 | static [MaxSource](net472_EventLogHelper_SmartEventLogger_MaxSource)(…) | Truncates the source name to meet the maximum length allowed by the Windows Event Log system. |
 | static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Specifies the [`IRegistryReader`](net472_EventLogHelper_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources). |
 | static [SetWriter](net472_EventLogHelper_SmartEventLogger_SetWriter)(…) | Sets the [`IEventLogWriter`](net472_EventLogHelper_IEventLogWriter) implementation used for logging operations. |

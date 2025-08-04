@@ -1,4 +1,30 @@
-# IEventLogWriter.WriteEntry method
+# IEventLogWriter.WriteEntry method (1 of 2)
+
+Writes the entry.
+
+```csharp
+public void WriteEntry(ref EventLog log, string message, EventLogEntryType eventType, int eventID, 
+    short category, ref byte[] rawData)
+```
+
+| parameter | description |
+| --- | --- |
+| log | The log. |
+| message | The message. |
+| eventType | The type. |
+| eventID | The event identifier. |
+| category | The category. |
+| rawData | The raw data. |
+
+## See Also
+
+* interface [IEventLogWriter](net90_EventLogHelper_IEventLogWriter)
+* namespace [EventLogHelper](net90_EventLogHelperNamespace)
+* assembly [EventLogHelper](net90_EventLogHelper)
+
+---
+
+# IEventLogWriter.WriteEntry method (2 of 2)
 
 Writes an entry to the specified event log using the given parameters.
 
