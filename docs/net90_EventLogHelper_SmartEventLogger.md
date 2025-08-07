@@ -10,6 +10,8 @@ public sealed class SmartEventLogger
 
 | name | description |
 | --- | --- |
+| static [AllowMultiEntryMessages](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) { get; set; } | Gets or sets a value indicating whether messages that exceed the Event Log length limit should be split across multiple entries. |
+| static [ContinuationMarker](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) { get; set; } | Gets or sets the continuation marker used when splitting long messages across multiple event log entries. |
 | static [LogName](net90_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System"). |
 | static [MachineName](net90_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine where log entries will be written. |
 | static [MaxKilobytes](net90_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum allowed size of the event log in kilobytes. |

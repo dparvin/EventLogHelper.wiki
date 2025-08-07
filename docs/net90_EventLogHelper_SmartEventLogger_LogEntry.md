@@ -9,7 +9,7 @@ public static void LogEntry(this EventLog eventLog, string message)
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 
 ## Remarks
 
@@ -34,7 +34,7 @@ public static void LogEntry(this EventLog eventLog, string message, byte[] rawDa
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 | rawData | Optional binary data to associate with the log entry. This can be `null` if unused. |
 
 ## Remarks
@@ -60,8 +60,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 
 ## Remarks
 
@@ -86,7 +86,7 @@ public static void LogEntry(this EventLog eventLog, string message, int eventID)
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 | eventID | A numeric identifier for the event. This value is application-defined and can be used for categorizing or filtering related log entries. |
 
 ## Remarks
@@ -112,7 +112,7 @@ public static void LogEntry(this EventLog eventLog, string message, short catego
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 | category | A numeric category for the event. This is typically used in categorized views of the Event Log. Use 0 if no category is needed. |
 
 ## Remarks
@@ -139,8 +139,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | rawData | Optional binary data to associate with the log entry. This can be `null` if unused. |
 
 ## Remarks
@@ -167,8 +167,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | eventID | A numeric identifier for the event. This value is application-defined and can be used for categorizing or filtering related log entries. |
 
 ## Remarks
@@ -195,8 +195,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | category | A numeric category for the event. This is typically used in categorized views of the Event Log. Use 0 if no category is needed. |
 
 ## Remarks
@@ -223,8 +223,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | eventID | A numeric identifier for the event. This value is application-defined and can be used for categorizing or filtering related log entries. |
 | rawData | Optional binary data to associate with the log entry. This can be `null` if unused. |
 
@@ -252,8 +252,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | eventID | A numeric identifier for the event. This value is application-defined and can be used for categorizing or filtering related log entries. |
 | category | A numeric category for the event. This is typically used in categorized views of the Event Log. Use 0 if no category is needed. |
 
@@ -281,8 +281,8 @@ public static void LogEntry(this EventLog eventLog, string message, EventLogEntr
 | parameter | description |
 | --- | --- |
 | eventLog | The EventLog instance to which the entry will be written. This must be properly initialized with a valid log name and source. |
-| message | The message to write to the event log. If `null` or empty, a default message is used. Messages longer than 32,766 characters are truncated and suffixed with `"... [TRUNCATED]"` unless a custom truncation marker is configured. If the message does not start with a square bracket, it is automatically prefixed with the source name in brackets (e.g., `[MySource]`). |
-| eventType | The type of event to log. Acceptable values include Error, Warning, and Information. If an unrecognized value is provided, the event is logged as Information. |
+| message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net90_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
+| eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
 | eventID | A numeric identifier for the event. This value is application-defined and can be used for categorizing or filtering related log entries. |
 | category | A numeric category for the event. This is typically used in categorized views of the Event Log. Use 0 if no category is needed. |
 | rawData | Optional binary data to associate with the log entry. This can be `null` if unused. |
