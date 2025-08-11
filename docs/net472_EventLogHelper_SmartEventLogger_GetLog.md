@@ -1,4 +1,40 @@
-# SmartEventLogger.GetLog method (1 of 4)
+# SmartEventLogger.GetLog method (1 of 6)
+
+Gets the entry log class to use for writing to the event log.
+
+```csharp
+public static EventLog GetLog()
+```
+
+## See Also
+
+* class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
+* namespace [EventLogHelper](net472_EventLogHelperNamespace)
+* assembly [EventLogHelper](net472_EventLogHelper)
+
+---
+
+# SmartEventLogger.GetLog method (2 of 6)
+
+Gets the entry log class to use for writing to the event log.
+
+```csharp
+public static EventLog GetLog(string sourceName)
+```
+
+| parameter | description |
+| --- | --- |
+| sourceName | The source name to associate with the event log entry. If `null` or empty, a source is automatically generated using the calling method's namespace, class, and method name. If the source exceeds 254 characters, it is automatically truncated. |
+
+## See Also
+
+* class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
+* namespace [EventLogHelper](net472_EventLogHelperNamespace)
+* assembly [EventLogHelper](net472_EventLogHelper)
+
+---
+
+# SmartEventLogger.GetLog method (3 of 6)
 
 Gets the entry log class to use for writing to the event log.
 
@@ -19,7 +55,7 @@ public static EventLog GetLog(string logName, string sourceName)
 
 ---
 
-# SmartEventLogger.GetLog method (2 of 4)
+# SmartEventLogger.GetLog method (4 of 6)
 
 Gets the entry log class to use for writing to the event log.
 
@@ -43,7 +79,7 @@ public static EventLog GetLog(string logName, string sourceName, int maxKilobyte
 
 ---
 
-# SmartEventLogger.GetLog method (3 of 4)
+# SmartEventLogger.GetLog method (5 of 6)
 
 Gets the entry log class to use for writing to the event log.
 
@@ -68,7 +104,7 @@ public static EventLog GetLog(string logName, string sourceName, int maxKilobyte
 
 ---
 
-# SmartEventLogger.GetLog method (4 of 4)
+# SmartEventLogger.GetLog method (6 of 6)
 
 Gets the entry log class to use for writing to the event log.
 

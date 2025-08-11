@@ -12,6 +12,7 @@ public sealed class SmartEventLogger
 | --- | --- |
 | static [AllowMultiEntryMessages](net90_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) { get; set; } | Gets or sets a value indicating whether messages that exceed the Event Log length limit should be split across multiple entries. |
 | static [ContinuationMarker](net90_EventLogHelper_SmartEventLogger_ContinuationMarker) { get; set; } | Gets or sets the continuation marker used when splitting long messages across multiple event log entries. |
+| static [IsInitialized](net90_EventLogHelper_SmartEventLogger_IsInitialized) { get; } | Gets a value indicating whether this instance is initialized. |
 | static [LogName](net90_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System"). |
 | static [MachineName](net90_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine where log entries will be written. |
 | static [MaxKilobytes](net90_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum allowed size of the event log in kilobytes. |
@@ -22,7 +23,9 @@ public sealed class SmartEventLogger
 | static [CanReadRegistryForLog](net90_EventLogHelper_SmartEventLogger_CanReadRegistryForLog)(…) | Determines if the current user has access (read or write) to the registry key for a given event log. |
 | static [CanReadRegistryForLogAndSource](net90_EventLogHelper_SmartEventLogger_CanReadRegistryForLogAndSource)(…) | Checks if the current user has read access to the registry key for a specific event log source. |
 | static [DefaultSource](net90_EventLogHelper_SmartEventLogger_DefaultSource)(…) | Attempts to determine a default source name for the given event log by inspecting the registry. (2 methods) |
-| static [GetLog](net90_EventLogHelper_SmartEventLogger_GetLog)(…) | Gets the entry log class to use for writing to the event log. (4 methods) |
+| static [GetLog](net90_EventLogHelper_SmartEventLogger_GetLog)() | Gets the entry log class to use for writing to the event log. |
+| static [GetLog](net90_EventLogHelper_SmartEventLogger_GetLog)(…) | Gets the entry log class to use for writing to the event log. (5 methods) |
+| static [InitializeConfiguration](net90_EventLogHelper_SmartEventLogger_InitializeConfiguration)() |  |
 | static [IsSourceRegisteredToLog](net90_EventLogHelper_SmartEventLogger_IsSourceRegisteredToLog)(…) | Checks whether a specific source is registered to a specific event log on the specified machine. |
 | static [Log](net90_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (36 methods) |
 | static [LogEntry](net90_EventLogHelper_SmartEventLogger_LogEntry)(…) | Writes a log entry to the specified EventLog with the given parameters. (11 methods) |
