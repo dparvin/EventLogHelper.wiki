@@ -1,6 +1,6 @@
 # IEventLogWriter.Exists method
 
-Determines whether the specified event log exists on the local computer.
+Determines whether the specified event log exists on the given machine.
 
 ```csharp
 public bool Exists(string logName, string machineName)
@@ -8,16 +8,16 @@ public bool Exists(string logName, string machineName)
 
 | parameter | description |
 | --- | --- |
-| logName | The name of the event log to check (e.g., "Application", "System", or a custom log name). |
-| machineName | Name of the machine. |
+| logName | The name of the event log to check (e.g., "Application", "System", or a custom log). |
+| machineName | The name of the target machine (use "." for the local machine). |
 
 ## Return Value
 
-`True` if the specified event log exists; otherwise, `False`.
+`True` if the log exists; otherwise, `False`.
 
 ## Remarks
 
-This method wraps String) to allow the check to be abstracted and testable via [`IEventLogWriter`](net90_EventLogHelper_IEventLogWriter).
+Wraps String) to enable testable checks for log existence.
 
 ## See Also
 

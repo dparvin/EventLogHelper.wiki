@@ -1,6 +1,6 @@
 # LoggingLevel enumeration
 
-Represents the logging levels for event logging. This enumeration is used to define the granularity of log messages.
+Defines the global logging level (threshold) that controls which log entries are written to the Windows Event Log.
 
 ```csharp
 public enum LoggingLevel
@@ -10,16 +10,27 @@ public enum LoggingLevel
 
 | name | value | description |
 | --- | --- | --- |
-| None | `99` | The none |
-| Verbose | `0` | The verbose |
-| Normal | `1` | The information |
-| Minimal | `2` | The warning |
-| Error | `3` | The error |
-| Critical | `4` | The critical |
+| None | `99` | No log entries will be written. |
+| Verbose | `0` | Write all log entries, including diagnostic Verbose entries. |
+| Normal | `1` | Write Info, Warning, Error, and Critical entries; suppress Verbose. |
+| Minimal | `2` | Write Warning, Error, and Critical entries; suppress Info and Verbose. |
+| Error | `3` | Write Error and Critical entries only. |
+| Critical | `4` | Write only Critical entries. |
 
 ## Remarks
 
-The levels range from None (no logging) to Critical (most severe). Log entries with this enumeration will only be written to the event log when the [`LoggingLevel`](net90_EventLogHelper_LoggingLevel) is high enough for the item being logged.
+This value acts as a filter: only log entries with a [`LoggingSeverity`](net90_EventLogHelper_LoggingSeverity) greater than or equal to the current [`LoggingLevel`](net90_EventLogHelper_LoggingLevel) will be written.
+
+For example, if the `CurrentLoggingLevel` is `Normal`, then entries with severities of `Info`, `Warning`, `Error`, or `Critical` are logged, while `Verbose` messages are suppressed.
+
+The levels are ordered from least to most restrictive:
+
+* **Verbose (0)** – All messages are written.
+* **Normal (1)** – Suppresses `Verbose`, writes Info and higher.
+* **Minimal (2)** – Suppresses `Verbose` and `Info`, writes Warning and higher.
+* **Error (3)** – Writes only Error and Critical entries.
+* **Critical (4)** – Writes only Critical entries.
+* **None (99)** – No entries are written.
 
 ## See Also
 

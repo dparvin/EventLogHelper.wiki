@@ -1,6 +1,6 @@
 # IEventLogWriter.CreateEventSource method
 
-Creates a new event source and associates it with the specified event log, if it does not already exist.
+Creates a new event source for the specified log on the given machine, if it does not already exist.
 
 ```csharp
 public void CreateEventSource(string sourceName, string logName, string machineName)
@@ -8,13 +8,13 @@ public void CreateEventSource(string sourceName, string logName, string machineN
 
 | parameter | description |
 | --- | --- |
-| sourceName | The name of the event source to create. |
-| logName | The name of the event log to associate the source with (e.g., "Application"). |
-| machineName | Name of the machine. |
+| sourceName | The name of the event source. |
+| logName | The log with which to associate the source (e.g., "Application"). |
+| machineName | The name of the machine (use "." for the local machine). |
 
 ## Remarks
 
-This method wraps String) to facilitate testable logging behavior. If the source already exists, no action is taken.
+Wraps String). If the source already exists, no action is taken.
 
 ## See Also
 

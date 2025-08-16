@@ -1,6 +1,6 @@
 # IEventLogWriter.WriteEntry method (1 of 2)
 
-Writes the entry.
+Writes an entry directly to an existing EventLog instance.
 
 ```csharp
 public void WriteEntry(ref EventLog log, string message, EventLogEntryType eventType, int eventID, 
@@ -9,12 +9,12 @@ public void WriteEntry(ref EventLog log, string message, EventLogEntryType event
 
 | parameter | description |
 | --- | --- |
-| log | The log. |
-| message | The message. |
-| eventType | The type. |
+| log | The target EventLog instance. |
+| message | The message to log. |
+| eventType | The event type. |
 | eventID | The event identifier. |
-| category | The category. |
-| rawData | The raw data. |
+| category | The category number. |
+| rawData | Optional binary data associated with the entry. |
 
 ## See Also
 
@@ -26,7 +26,7 @@ public void WriteEntry(ref EventLog log, string message, EventLogEntryType event
 
 # IEventLogWriter.WriteEntry method (2 of 2)
 
-Writes an entry to the specified event log using the given parameters.
+Writes an entry to the specified event log using explicit log and source details.
 
 ```csharp
 public void WriteEntry(string machineName, string logName, string sourceName, string message, 
@@ -36,18 +36,17 @@ public void WriteEntry(string machineName, string logName, string sourceName, st
 
 | parameter | description |
 | --- | --- |
-| machineName | The name of the machine where this is getting logged to. |
-| logName | The name of the event log to write to (e.g., "Application" or "CustomLog"). |
-| sourceName | The source of the log entry. This must be registered with the specified log. |
-| message | The message text to log. If too long, it will be truncated to the maximum allowed length. |
-| eventType | The type of event to log (e.g., Information, Error). |
-| eventId | The application-defined identifier for the event. |
-| category | An application-defined category number for the event. |
-| rawData | Optional raw binary data to associate with the entry. Can be `Nothing` if not used. |
-
-## Remarks
-
-This method creates a new EventLog instance targeting the specified log and writes the entry with the given parameters. The source must be associated with the log prior to calling this method.
+| machineName | The name of the machine where the log entry will be written. |
+| logName | The name of the log to write to. |
+| sourceName | The event source name (must already be registered with the log). |
+| message | The message text to log. If too long, it will be truncated. |
+| eventType | The event type (Information, Warning, Error, etc.). |
+| eventId | Application-defined identifier for the event. |
+| category | Application-defined category number for the event. |
+| rawData | Optional binary data associated with the entry (can be `Nothing`). |
+| maxKilobytes | Maximum log size in kilobytes. |
+| retentionDays | Retention policy in days. |
+| writeInitEntry | If `True`, an initialization entry is written if the log is first created. |
 
 ## See Also
 

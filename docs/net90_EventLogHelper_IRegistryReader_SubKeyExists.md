@@ -1,6 +1,6 @@
 # IRegistryReader.SubKeyExists method
 
-Determines whether a specific subkey exists within the given registry hive on the specified machine.
+Checks whether a specific registry subkey exists under the given hive and path.
 
 ```csharp
 public bool SubKeyExists(RegistryHive hive, string machineName, string path)
@@ -9,12 +9,16 @@ public bool SubKeyExists(RegistryHive hive, string machineName, string path)
 | parameter | description |
 | --- | --- |
 | hive | The root RegistryHive (e.g., `RegistryHive.LocalMachine`, `RegistryHive.CurrentUser`) where the lookup begins. |
-| machineName | The name of the target machine. Use `"."` for the local machine. |
-| path | The registry path under the specified hive to check for existence (e.g., `"SYSTEM\CurrentControlSet\Services\EventLog\Application"`). |
+| machineName | The target machine name. Use `"."` to indicate the local machine. |
+| path | The registry subkey path relative to the hive (e.g., `"SYSTEM\CurrentControlSet\Services\EventLog\Application"`). |
 
 ## Return Value
 
-`true` if the registry subkey exists; otherwise, `false`.
+`True` if the subkey exists; otherwise, `False`.
+
+## Remarks
+
+Useful for checking if required event log configuration keys exist before attempting to create or write to an event source.
 
 ## See Also
 

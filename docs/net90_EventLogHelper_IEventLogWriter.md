@@ -1,6 +1,6 @@
 # IEventLogWriter interface
 
-Interface for writing to the event log.
+Defines the contract for writing to and managing Windows Event Logs.
 
 ```csharp
 public interface IEventLogWriter
@@ -10,11 +10,17 @@ public interface IEventLogWriter
 
 | name | description |
 | --- | --- |
-| [CreateEventSource](net90_EventLogHelper_IEventLogWriter_CreateEventSource)(…) | Creates a new event source and associates it with the specified event log, if it does not already exist. |
-| [Exists](net90_EventLogHelper_IEventLogWriter_Exists)(…) | Determines whether the specified event log exists on the local computer. |
-| [GetLog](net90_EventLogHelper_IEventLogWriter_GetLog)(…) | Gets the log. |
-| [SourceExists](net90_EventLogHelper_IEventLogWriter_SourceExists)(…) | Determines whether the specified event source is registered with the given event log on the local computer. |
-| [WriteEntry](net90_EventLogHelper_IEventLogWriter_WriteEntry)(…) | Writes an entry to the specified event log using the given parameters. (2 methods) |
+| [CreateEventSource](net90_EventLogHelper_IEventLogWriter_CreateEventSource)(…) | Creates a new event source for the specified log on the given machine, if it does not already exist. |
+| [Exists](net90_EventLogHelper_IEventLogWriter_Exists)(…) | Determines whether the specified event log exists on the given machine. |
+| [GetLog](net90_EventLogHelper_IEventLogWriter_GetLog)(…) | Retrieves or initializes an EventLog instance with the specified configuration. |
+| [SourceExists](net90_EventLogHelper_IEventLogWriter_SourceExists)(…) | Determines whether the specified event source is registered on the given machine. |
+| [WriteEntry](net90_EventLogHelper_IEventLogWriter_WriteEntry)(…) | Writes an entry to the specified event log using explicit log and source details. (2 methods) |
+
+## Remarks
+
+The [`IEventLogWriter`](net90_EventLogHelper_IEventLogWriter) interface abstracts all direct interactions with EventLog. This allows event log operations (such as creating sources, checking for existence, and writing entries) to be performed in a testable and mockable way.
+
+The default implementation wraps the .NET Framework EventLog API, but custom implementations can be supplied for unit testing, redirection (e.g., writing to a file), or specialized logging behavior.
 
 ## See Also
 

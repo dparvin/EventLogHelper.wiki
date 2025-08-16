@@ -1,6 +1,6 @@
 # IRegistryReader interface
 
-Provides an abstraction for reading and validating access to the Windows Registry. This interface allows for decoupled implementations, enabling unit testing and mocking of registry access.
+Provides an abstraction layer for reading from and validating access to the Windows Registry.
 
 ```csharp
 public interface IRegistryReader
@@ -10,9 +10,15 @@ public interface IRegistryReader
 
 | name | description |
 | --- | --- |
-| [GetDefaultEventLogSource](net472_EventLogHelper_IRegistryReader_GetDefaultEventLogSource)(…) | Attempts to determine a default source name for the given event log by inspecting the registry. |
-| [HasRegistryAccess](net472_EventLogHelper_IRegistryReader_HasRegistryAccess)(…) | Determines whether the current user has permission to access a specific registry location, with an option to check for write access. |
-| [SubKeyExists](net472_EventLogHelper_IRegistryReader_SubKeyExists)(…) | Determines whether a specific subkey exists within the given registry hive on the specified machine. |
+| [GetDefaultEventLogSource](net472_EventLogHelper_IRegistryReader_GetDefaultEventLogSource)(…) | Attempts to determine a default event source for the specified event log. |
+| [HasRegistryAccess](net472_EventLogHelper_IRegistryReader_HasRegistryAccess)(…) | Verifies whether the current user has sufficient permissions to access a registry key. |
+| [SubKeyExists](net472_EventLogHelper_IRegistryReader_SubKeyExists)(…) | Checks whether a specific registry subkey exists under the given hive and path. |
+
+## Remarks
+
+The [`IRegistryReader`](net472_EventLogHelper_IRegistryReader) interface decouples registry operations from direct calls to Registry. This enables safer, more testable code by allowing registry access to be mocked or replaced in unit tests without requiring actual machine registry modifications.
+
+Implementations typically wrap RegistryKey APIs, but custom implementations may return simulated results for testing security scenarios (e.g., missing permissions, missing keys).
 
 ## See Also
 

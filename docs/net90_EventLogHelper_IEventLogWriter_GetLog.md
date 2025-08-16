@@ -1,6 +1,6 @@
 # IEventLogWriter.GetLog method
 
-Gets the log.
+Retrieves or initializes an EventLog instance with the specified configuration.
 
 ```csharp
 public EventLog GetLog(string machineName, string logName, string sourceName, int maxKilobytes, 
@@ -9,12 +9,16 @@ public EventLog GetLog(string machineName, string logName, string sourceName, in
 
 | parameter | description |
 | --- | --- |
-| machineName | Name of the machine. |
-| logName | Name of the log. |
-| sourceName | Name of the source. |
-| maxKilobytes | The maximum kilobytes. |
-| retentionDays | The retention days. |
-| writeInitEntry | if set to `true` [write initialize entry]. |
+| machineName | The name of the machine (use "." for the local machine). |
+| logName | The name of the log (e.g., "Application" or a custom log). |
+| sourceName | The name of the event source to use or create. |
+| maxKilobytes | Maximum size of the log in kilobytes. |
+| retentionDays | Number of days to retain log entries before overwriting. |
+| writeInitEntry | If `True`, an initialization entry is written upon setup. |
+
+## Return Value
+
+An EventLog instance configured with the specified parameters.
 
 ## See Also
 

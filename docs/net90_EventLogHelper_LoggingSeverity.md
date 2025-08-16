@@ -1,6 +1,6 @@
 # LoggingSeverity enumeration
 
-Represents the severity levels for logging events. This enumeration is used to categorize log messages based on their importance and urgency.
+Represents the severity of an individual log entry.
 
 ```csharp
 public enum LoggingSeverity
@@ -10,15 +10,23 @@ public enum LoggingSeverity
 
 | name | value | description |
 | --- | --- | --- |
-| Verbose | `0` | The verbose |
-| Info | `1` | The information |
-| Warning | `2` | The warning |
-| Error | `3` | The error |
-| Critical | `4` | The critical |
+| Verbose | `0` | Detailed diagnostic or tracing information (lowest importance). |
+| Info | `1` | General informational messages about normal application flow. |
+| Warning | `2` | Non-critical issues, recoverable problems, or unexpected conditions. |
+| Error | `3` | Errors or failures that prevent normal operation. |
+| Critical | `4` | Severe failures requiring immediate attention (highest importance). |
 
 ## Remarks
 
-The severity levels range from Verbose (least severe) to Critical (most severe). Log entries with this enumeration will only be written to the event log when if the [`LoggingLevel`](net90_EventLogHelper_LoggingLevel) is low enough for the item getting logged.
+Each log entry specifies a [`LoggingSeverity`](net90_EventLogHelper_LoggingSeverity) that reflects its importance or urgency. Whether the entry is actually written to the event log depends on the current [`LoggingLevel`](net90_EventLogHelper_LoggingLevel): only entries whose severity is greater than or equal to the active logging level are recorded.
+
+The severity values are ordered from least to most important:
+
+* **Verbose (0)** – Detailed diagnostic or tracing information.
+* **Info (1)** – General informational messages about normal operation.
+* **Warning (2)** – Non-critical issues or unexpected conditions.
+* **Error (3)** – Failures or serious problems that need attention.
+* **Critical (4)** – Severe failures that require immediate action.
 
 ## See Also
 

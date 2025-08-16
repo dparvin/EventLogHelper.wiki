@@ -1,6 +1,6 @@
 # IEventLogWriter.SourceExists method
 
-Determines whether the specified event source is registered with the given event log on the local computer.
+Determines whether the specified event source is registered on the given machine.
 
 ```csharp
 public bool SourceExists(string sourceName, string machineName)
@@ -8,16 +8,16 @@ public bool SourceExists(string sourceName, string machineName)
 
 | parameter | description |
 | --- | --- |
-| sourceName | The name of the event source to check. |
-| machineName | Name of the machine. |
+| sourceName | The event source name to check. |
+| machineName | The name of the target machine (use "." for the local machine). |
 
 ## Return Value
 
-`True` if the specified event source exists and is registered with the given log; otherwise, `False`.
+`True` if the source exists; otherwise, `False`.
 
 ## Remarks
 
-This method wraps String) and is used to allow testable verification of the event source.
+Wraps String) to allow testable verification of event sources.
 
 ## See Also
 

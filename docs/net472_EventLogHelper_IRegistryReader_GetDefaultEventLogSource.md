@@ -1,6 +1,6 @@
 # IRegistryReader.GetDefaultEventLogSource method
 
-Attempts to determine a default source name for the given event log by inspecting the registry.
+Attempts to determine a default event source for the specified event log.
 
 ```csharp
 public string GetDefaultEventLogSource(string logName, string machineName)
@@ -8,12 +8,16 @@ public string GetDefaultEventLogSource(string logName, string machineName)
 
 | parameter | description |
 | --- | --- |
-| logName | The name of the event log (e.g., "Application", "System"). |
-| machineName | The target machine name, or "." for the local machine. |
+| logName | The name of the event log (e.g., "Application", "System", or a custom log). |
+| machineName | The target machine name. Use `"."` for the local machine. |
 
 ## Return Value
 
 The name of a registered event source, or an empty string if none are found.
+
+## Remarks
+
+This can be used as a fallback when an explicit source name has not been provided.
 
 ## See Also
 

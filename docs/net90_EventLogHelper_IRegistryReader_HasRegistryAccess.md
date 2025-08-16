@@ -1,6 +1,6 @@
 # IRegistryReader.HasRegistryAccess method
 
-Determines whether the current user has permission to access a specific registry location, with an option to check for write access.
+Verifies whether the current user has sufficient permissions to access a registry key.
 
 ```csharp
 public bool HasRegistryAccess(RegistryHive hive, string machineName, string registryPath, 
@@ -9,14 +9,18 @@ public bool HasRegistryAccess(RegistryHive hive, string machineName, string regi
 
 | parameter | description |
 | --- | --- |
-| hive | The root RegistryHive to open (e.g., `RegistryHive.LocalMachine`). |
-| machineName | The name of the machine to access. Use `"."` for the local machine. |
-| registryPath | The path of the registry key relative to the specified hive (e.g., `"SYSTEM\CurrentControlSet\Services\EventLog\Application"`). |
-| writeAccess | If `true`, checks for write permission; otherwise, checks for read access. |
+| hive | The root RegistryHive (e.g., `RegistryHive.LocalMachine`). |
+| machineName | The target machine name. Use `"."` for the local machine. |
+| registryPath | The registry key path relative to the specified hive. |
+| writeAccess | If `True`, checks whether write access is allowed; if `False`, checks for read access. |
 
 ## Return Value
 
-`true` if access is permitted; otherwise, `false`.
+`True` if the user has the requested access; otherwise, `False`.
+
+## Remarks
+
+This method is critical when creating event sources, since writing registry entries in `SYSTEM\CurrentControlSet\Services\EventLog` requires administrative privileges.
 
 ## See Also
 
