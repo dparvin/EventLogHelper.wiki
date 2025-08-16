@@ -1,5 +1,7 @@
 # SmartEventLogger.InitializeConfiguration method
 
+Reads configuration values from `App.config`, `Web.config`, or `appsettings.json` (depending on the target framework) and applies them to [`SmartEventLogger`](net90_EventLogHelper_SmartEventLogger) defaults.
+
 ```csharp
 public static void InitializeConfiguration()
 ```
