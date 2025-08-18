@@ -1,6 +1,6 @@
 # SmartEventLogger.CurrentLoggingLevel property
 
-Gets or sets the current logging level.
+Gets or sets the minimum [`LoggingLevel`](net472_EventLogHelper_LoggingLevel) that must be met for log entries to be written.
 
 ```csharp
 public static LoggingLevel CurrentLoggingLevel { get; set; }
@@ -8,7 +8,11 @@ public static LoggingLevel CurrentLoggingLevel { get; set; }
 
 ## Property Value
 
-The current logging level.
+The currently active logging level. Entries with a severity below this level will be ignored. Defaults to Normal.
+
+## Remarks
+
+This property acts as a global filter to increase or decrease the verbosity of logging at runtime. For example, setting this to Verbose allows all entries to be logged, while Minimal ensures only warnings, errors, and critical entries are written.
 
 ## See Also
 

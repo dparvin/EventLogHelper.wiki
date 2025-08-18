@@ -1,6 +1,6 @@
 # SmartEventLogger.LoggingSeverity property
 
-Gets or sets the logging severity.
+Gets or sets the default `LoggingSeverity` applied to log entries when no explicit severity is specified.
 
 ```csharp
 public static LoggingSeverity LoggingSeverity { get; set; }
@@ -8,7 +8,11 @@ public static LoggingSeverity LoggingSeverity { get; set; }
 
 ## Property Value
 
-The logging severity.
+The default severity level for new log entries. Defaults to Info.
+
+## Remarks
+
+This property determines the baseline importance assigned to entries that do not specify a severity. For example, a call such as `SmartEventLogger.Log("Started service.")` will use this value. Combined with [`CurrentLoggingLevel`](net472_EventLogHelper_SmartEventLogger_CurrentLoggingLevel), it controls whether the entry is written or ignored.
 
 ## See Also
 

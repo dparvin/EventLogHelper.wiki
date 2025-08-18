@@ -12,14 +12,15 @@ public sealed class SmartEventLogger
 | --- | --- |
 | static [AllowMultiEntryMessages](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) { get; set; } | Gets or sets a value indicating whether messages that exceed the Event Log length limit should be split across multiple entries. |
 | static [ContinuationMarker](net472_EventLogHelper_SmartEventLogger_ContinuationMarker) { get; set; } | Gets or sets the continuation marker used when splitting long messages across multiple event log entries. |
-| static [CurrentLoggingLevel](net472_EventLogHelper_SmartEventLogger_CurrentLoggingLevel) { get; set; } | Gets or sets the current logging level. |
+| static [CurrentLoggingLevel](net472_EventLogHelper_SmartEventLogger_CurrentLoggingLevel) { get; set; } | Gets or sets the minimum [`LoggingLevel`](net472_EventLogHelper_LoggingLevel) that must be met for log entries to be written. |
 | static [IsInitialized](net472_EventLogHelper_SmartEventLogger_IsInitialized) { get; } | Gets a value indicating whether this instance is initialized. |
-| static [LoggingSeverity](net472_EventLogHelper_SmartEventLogger_LoggingSeverity) { get; set; } | Gets or sets the logging severity. |
+| static [LoggingSeverity](net472_EventLogHelper_SmartEventLogger_LoggingSeverity) { get; set; } | Gets or sets the default [`LoggingSeverity`](net472_EventLogHelper_SmartEventLogger_LoggingSeverity) applied to log entries when no explicit severity is specified. |
 | static [LogName](net472_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System"). |
 | static [MachineName](net472_EventLogHelper_SmartEventLogger_MachineName) { get; set; } | Gets or sets the name of the machine where log entries will be written. |
 | static [MaxKilobytes](net472_EventLogHelper_SmartEventLogger_MaxKilobytes) { get; set; } | Gets or sets the maximum allowed size of the event log in kilobytes. |
 | static [RetentionDays](net472_EventLogHelper_SmartEventLogger_RetentionDays) { get; set; } | Gets or sets the number of days event entries are retained before being overwritten. |
 | static [SourceName](net472_EventLogHelper_SmartEventLogger_SourceName) { get; set; } | Gets or sets the name of the event source associated with log entries. |
+| static [SourceResolutionBehavior](net472_EventLogHelper_SmartEventLogger_SourceResolutionBehavior) { get; set; } | Gets or sets the strategy used when resolving event sources that are registered under a different log than the one requested. |
 | static [TruncationMarker](net472_EventLogHelper_SmartEventLogger_TruncationMarker) { get; set; } | Gets or sets the marker text used when a message is too long and must be truncated. |
 | static [WriteInitEntry](net472_EventLogHelper_SmartEventLogger_WriteInitEntry) { get; set; } | Gets or sets a value indicating whether an informational entry should be written when a new log is created. |
 | static [CanReadRegistryForLog](net472_EventLogHelper_SmartEventLogger_CanReadRegistryForLog)(…) | Determines if the current user has access (read or write) to the registry key for a given event log. |
