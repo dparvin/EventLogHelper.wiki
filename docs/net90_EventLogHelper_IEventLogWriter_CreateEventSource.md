@@ -3,7 +3,8 @@
 Creates a new event source for the specified log on the given machine, if it does not already exist.
 
 ```csharp
-public void CreateEventSource(string sourceName, string logName, string machineName)
+public void CreateEventSource(ref string sourceName, ref string logName, ref string machineName, 
+    int maxKilobytes, int retentionDays)
 ```
 
 | parameter | description |
@@ -11,6 +12,8 @@ public void CreateEventSource(string sourceName, string logName, string machineN
 | sourceName | The name of the event source. |
 | logName | The log with which to associate the source (e.g., "Application"). |
 | machineName | The name of the machine (use "." for the local machine). |
+| maxKilobytes | The maximum kilobytes. |
+| retentionDays | The retention days. |
 
 ## Remarks
 
