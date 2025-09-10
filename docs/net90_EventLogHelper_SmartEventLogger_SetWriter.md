@@ -1,6 +1,6 @@
 # SmartEventLogger.SetWriter method
 
-Sets the [`IEventLogWriter`](net90_EventLogHelper_IEventLogWriter) implementation used for logging operations.
+Sets the [`IEventLogWriter`](net90_EventLogHelper.Interfaces_IEventLogWriter) implementation used for logging operations.
 
 ```csharp
 public static void SetWriter(IEventLogWriter writer)
@@ -16,7 +16,7 @@ This method is primarily intended for use in unit tests or advanced scenarios wh
 
 ## See Also
 
-* interface [IEventLogWriter](net90_EventLogHelper_IEventLogWriter)
+* interface [IEventLogWriter](net90_EventLogHelper.Interfaces_IEventLogWriter)
 * class [SmartEventLogger](net90_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net90_EventLogHelperNamespace)
 * assembly [EventLogHelper](net90_EventLogHelper)

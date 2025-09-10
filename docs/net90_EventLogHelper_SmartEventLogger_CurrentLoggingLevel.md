@@ -1,6 +1,6 @@
 # SmartEventLogger.CurrentLoggingLevel property
 
-Gets or sets the minimum [`LoggingLevel`](net90_EventLogHelper_LoggingLevel) that must be met for log entries to be written.
+Gets or sets the minimum [`LoggingLevel`](net90_EventLogHelper.Enums_LoggingLevel) that must be met for log entries to be written.
 
 ```csharp
 public static LoggingLevel CurrentLoggingLevel { get; set; }
@@ -16,7 +16,7 @@ This property acts as a global filter to increase or decrease the verbosity of l
 
 ## See Also
 
-* enum [LoggingLevel](net90_EventLogHelper_LoggingLevel)
+* enum [LoggingLevel](net90_EventLogHelper.Enums_LoggingLevel)
 * class [SmartEventLogger](net90_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net90_EventLogHelperNamespace)
 * assembly [EventLogHelper](net90_EventLogHelper)

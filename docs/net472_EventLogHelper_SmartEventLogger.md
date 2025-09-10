@@ -12,7 +12,8 @@ public sealed class SmartEventLogger
 | --- | --- |
 | static [AllowMultiEntryMessages](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) { get; set; } | Gets or sets a value indicating whether messages that exceed the Event Log length limit should be split across multiple entries. |
 | static [ContinuationMarker](net472_EventLogHelper_SmartEventLogger_ContinuationMarker) { get; set; } | Gets or sets the continuation marker used when splitting long messages across multiple event log entries. |
-| static [CurrentLoggingLevel](net472_EventLogHelper_SmartEventLogger_CurrentLoggingLevel) { get; set; } | Gets or sets the minimum [`LoggingLevel`](net472_EventLogHelper_LoggingLevel) that must be met for log entries to be written. |
+| static [CurrentLoggingLevel](net472_EventLogHelper_SmartEventLogger_CurrentLoggingLevel) { get; set; } | Gets or sets the minimum [`LoggingLevel`](net472_EventLogHelper.Enums_LoggingLevel) that must be met for log entries to be written. |
+| static [IncludeSourceInMessage](net472_EventLogHelper_SmartEventLogger_IncludeSourceInMessage) { get; set; } | Gets or sets a value indicating whether to include the source in the message. |
 | static [IsInitialized](net472_EventLogHelper_SmartEventLogger_IsInitialized) { get; } | Gets a value indicating whether this instance is initialized. |
 | static [LoggingSeverity](net472_EventLogHelper_SmartEventLogger_LoggingSeverity) { get; set; } | Gets or sets the default [`LoggingSeverity`](net472_EventLogHelper_SmartEventLogger_LoggingSeverity) applied to log entries when no explicit severity is specified. |
 | static [LogName](net472_EventLogHelper_SmartEventLogger_LogName) { get; set; } | Gets or sets the name of the Windows Event Log to write to (e.g., "Application", "System"). |
@@ -33,8 +34,8 @@ public sealed class SmartEventLogger
 | static [Log](net472_EventLogHelper_SmartEventLogger_Log)(…) | Writes an entry to the Windows Event Log using the provided parameters. (72 methods) |
 | static [LogEntry](net472_EventLogHelper_SmartEventLogger_LogEntry)(…) | Writes a log entry to the specified EventLog with the given parameters. (22 methods) |
 | static [MaxSource](net472_EventLogHelper_SmartEventLogger_MaxSource)(…) | Truncates the source name to meet the maximum length allowed by the Windows Event Log system. |
-| static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Specifies the [`IRegistryReader`](net472_EventLogHelper_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources). |
-| static [SetWriter](net472_EventLogHelper_SmartEventLogger_SetWriter)(…) | Sets the [`IEventLogWriter`](net472_EventLogHelper_IEventLogWriter) implementation used for logging operations. |
+| static [SetRegistryReader](net472_EventLogHelper_SmartEventLogger_SetRegistryReader)(…) | Specifies the [`IRegistryReader`](net472_EventLogHelper.Interfaces_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources). |
+| static [SetWriter](net472_EventLogHelper_SmartEventLogger_SetWriter)(…) | Sets the [`IEventLogWriter`](net472_EventLogHelper.Interfaces_IEventLogWriter) implementation used for logging operations. |
 | static [Source](net472_EventLogHelper_SmartEventLogger_Source)(…) | Returns a default event source name. If none is provided, this attempts to determine the calling method's fully qualified name as the source. |
 
 ## Remarks

@@ -16,7 +16,7 @@ This setting controls how [`SmartEventLogger`](net472_EventLogHelper_SmartEventL
 
 ## See Also
 
-* enum [SourceResolutionBehavior](net472_EventLogHelper_SourceResolutionBehavior)
+* enum [SourceResolutionBehavior](net472_EventLogHelper.Enums_SourceResolutionBehavior)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)

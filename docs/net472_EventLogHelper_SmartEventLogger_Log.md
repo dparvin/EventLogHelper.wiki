@@ -99,7 +99,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -155,7 +155,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -240,7 +240,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -325,7 +325,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -384,7 +384,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -474,7 +474,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -563,7 +563,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -623,7 +623,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -684,7 +684,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -716,7 +716,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -810,7 +810,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -873,7 +873,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -905,7 +905,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -937,7 +937,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1031,7 +1031,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1064,7 +1064,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1129,7 +1129,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1162,7 +1162,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1259,7 +1259,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1292,7 +1292,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1358,7 +1358,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1458,7 +1458,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1492,7 +1492,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1559,7 +1559,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1628,7 +1628,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1663,7 +1663,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1732,7 +1732,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1802,7 +1802,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1874,7 +1874,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -1979,7 +1979,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2017,7 +2017,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2092,7 +2092,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2165,7 +2165,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2204,7 +2204,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2280,7 +2280,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -2320,7 +2320,7 @@ This method handles safe formatting, validation, and optional message splitting 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)

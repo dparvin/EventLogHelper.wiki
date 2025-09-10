@@ -121,7 +121,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -176,7 +176,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -261,7 +261,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -318,7 +318,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -347,7 +347,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -377,7 +377,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -436,7 +436,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -495,7 +495,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -526,7 +526,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -587,7 +587,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)
@@ -619,7 +619,7 @@ This method uses configured or default values for formatting and fallbacks. The 
 
 ## See Also
 
-* enum [LoggingSeverity](net472_EventLogHelper_LoggingSeverity)
+* enum [LoggingSeverity](net472_EventLogHelper.Enums_LoggingSeverity)
 * class [SmartEventLogger](net472_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net472_EventLogHelperNamespace)
 * assembly [EventLogHelper](net472_EventLogHelper)

@@ -1,6 +1,6 @@
 # SmartEventLogger.SetRegistryReader method
 
-Specifies the [`IRegistryReader`](net90_EventLogHelper_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources).
+Specifies the [`IRegistryReader`](net90_EventLogHelper.Interfaces_IRegistryReader) implementation to use when accessing the Windows Registry for log-related operations (e.g., determining default event log sources).
 
 ```csharp
 public static void SetRegistryReader(IRegistryReader reader)
@@ -8,7 +8,7 @@ public static void SetRegistryReader(IRegistryReader reader)
 
 | parameter | description |
 | --- | --- |
-| reader | The custom [`IRegistryReader`](net90_EventLogHelper_IRegistryReader) instance to use. This is typically used for unit testing or customizing how registry access is performed. If not set, the default implementation will be used. |
+| reader | The custom [`IRegistryReader`](net90_EventLogHelper.Interfaces_IRegistryReader) instance to use. This is typically used for unit testing or customizing how registry access is performed. If not set, the default implementation will be used. |
 
 ## Remarks
 
@@ -16,7 +16,7 @@ This method allows injection of a mock or testable registry reader. In productio
 
 ## See Also
 
-* interface [IRegistryReader](net90_EventLogHelper_IRegistryReader)
+* interface [IRegistryReader](net90_EventLogHelper.Interfaces_IRegistryReader)
 * class [SmartEventLogger](net90_EventLogHelper_SmartEventLogger)
 * namespace [EventLogHelper](net90_EventLogHelperNamespace)
 * assembly [EventLogHelper](net90_EventLogHelper)
