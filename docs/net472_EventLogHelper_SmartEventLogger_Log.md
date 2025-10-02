@@ -2216,15 +2216,15 @@ This method handles safe formatting, validation, and optional message splitting 
 Writes an entry (or entries) to the Windows Event Log using the specified parameters.
 
 ```csharp
-public static void Log(string _machineName, string _logName, string sourceName, string message, 
-    EventLogEntryType eventType, int eventID, short category, byte[] rawData, int maxKilobytes, 
-    int retentionDays, bool writeInitEntry)
+public static void Log(string targetMachineName, string targetLogName, string sourceName, 
+    string message, EventLogEntryType eventType, int eventID, short category, byte[] rawData, 
+    int maxKilobytes, int retentionDays, bool writeInitEntry)
 ```
 
 | parameter | description |
 | --- | --- |
-| _machineName | The name of the machine where the event log resides. Use `"."` for the local machine. If `null` or empty, the local machine is used by default, or the value of the [`MachineName`](net472_EventLogHelper_SmartEventLogger_MachineName) property if set. |
-| _logName | The name of the event log (e.g., `"Application"`, `"System"`, or a custom log name). If `null` or empty, the value of the [`LogName`](net472_EventLogHelper_SmartEventLogger_LogName) property is used. |
+| targetMachineName | The name of the machine where the event log resides. Use `"."` for the local machine. If `null` or empty, the local machine is used by default, or the value of the [`MachineName`](net472_EventLogHelper_SmartEventLogger_MachineName) property if set. |
+| targetLogName | The name of the event log (e.g., `"Application"`, `"System"`, or a custom log name). If `null` or empty, the value of the [`LogName`](net472_EventLogHelper_SmartEventLogger_LogName) property is used. |
 | sourceName | The source name for the event entry. If `null` or empty, a source is auto-generated from the calling method's namespace, class, and method name. If the resulting name exceeds 254 characters, it will be truncated. |
 | message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net472_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net472_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 | eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |
@@ -2292,15 +2292,15 @@ This method handles safe formatting, validation, and optional message splitting 
 Writes an entry (or entries) to the Windows Event Log using the specified parameters.
 
 ```csharp
-public static void Log(string _machineName, string _logName, string sourceName, string message, 
-    EventLogEntryType eventType, int eventID, short category, byte[] rawData, int maxKilobytes, 
-    int retentionDays, bool writeInitEntry, LoggingSeverity EntrySeverity)
+public static void Log(string targetMachineName, string targetLogName, string sourceName, 
+    string message, EventLogEntryType eventType, int eventID, short category, byte[] rawData, 
+    int maxKilobytes, int retentionDays, bool writeInitEntry, LoggingSeverity EntrySeverity)
 ```
 
 | parameter | description |
 | --- | --- |
-| _machineName | The name of the machine where the event log resides. Use `"."` for the local machine. If `null` or empty, the local machine is used by default, or the value of the [`MachineName`](net472_EventLogHelper_SmartEventLogger_MachineName) property if set. |
-| _logName | The name of the event log (e.g., `"Application"`, `"System"`, or a custom log name). If `null` or empty, the value of the [`LogName`](net472_EventLogHelper_SmartEventLogger_LogName) property is used. |
+| targetMachineName | The name of the machine where the event log resides. Use `"."` for the local machine. If `null` or empty, the local machine is used by default, or the value of the [`MachineName`](net472_EventLogHelper_SmartEventLogger_MachineName) property if set. |
+| targetLogName | The name of the event log (e.g., `"Application"`, `"System"`, or a custom log name). If `null` or empty, the value of the [`LogName`](net472_EventLogHelper_SmartEventLogger_LogName) property is used. |
 | sourceName | The source name for the event entry. If `null` or empty, a source is auto-generated from the calling method's namespace, class, and method name. If the resulting name exceeds 254 characters, it will be truncated. |
 | message | The message to log. If `null` or empty, a default message is used. If [`AllowMultiEntryMessages`](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `false` (default), messages longer than 32,766 characters are truncated and suffixed with the [`TruncationMarker`](net472_EventLogHelper_SmartEventLogger_TruncationMarker) (e.g., `"... [TRUNCATED]"`). If [`AllowMultiEntryMessages`](net472_EventLogHelper_SmartEventLogger_AllowMultiEntryMessages) is `true`, long messages are split into multiple event entries, each prefixed with part information (e.g., `[Part 1/3]`) and intermediate entries are suffixed with the [`ContinuationMarker`](net472_EventLogHelper_SmartEventLogger_ContinuationMarker) (e.g., `" ..."`) to indicate continuation. |
 | eventType | The type of event. Valid values are Error, Warning, and Information. If invalid, `Information` is used. |

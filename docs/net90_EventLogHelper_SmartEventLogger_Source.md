@@ -3,12 +3,12 @@
 Returns a default event source name. If none is provided, this attempts to determine the calling method's fully qualified name as the source.
 
 ```csharp
-public static string Source(string _sourceName = null)
+public static string Source(string eventSourceName = null)
 ```
 
 | parameter | description |
 | --- | --- |
-| _sourceName | Optional. A specific source name to use. If null or empty, the calling method will be used. |
+| eventSourceName | Optional. A specific source name to use. If null or empty, the calling method will be used. |
 
 ## Return Value
 
